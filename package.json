@@ -1,0 +1,10 @@
+{
+  "name": "daily-workspace-registro-atividades",
+  "version": "2.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "audit": "node tests/audit.mjs"
+  },
+  "description": "Painel local para registro de atividades, cronômetro e relatórios."
+}
