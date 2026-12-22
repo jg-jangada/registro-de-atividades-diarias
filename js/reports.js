@@ -84,7 +84,7 @@ export function buildSmartReport(records, selectedDate) {
     grouped.get(category.id).items.push(item);
   });
 
-  const lines = [`Boa tarde! Seguem as atividades realizadas em ${dateLabel}:`, ''];
+  const lines = [`Boa tarde! \n\nSeguem as atividades realizadas em ${dateLabel}:`, ''];
   if (!items.length) {
     lines.push('Não há atividades registradas para esta data.');
   } else {
